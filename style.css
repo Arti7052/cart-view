@@ -1,0 +1,94 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cart-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden; /* so top background fits cleanly */
+}
+
+.cart-header {
+    background-color: #fff3eb; /* same light peach as image */
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: -24px;
+    margin-left: -23px;
+    margin-right: -24px;
+}
+
+.cart-header .title {
+    font-weight: bold;
+    color: #00205b; /* dark navy text */
+    margin: 0;
+}
+
+.cart-header .item-count {
+    font-weight: 600;
+    color: #6c5a74; /* muted purple */
+}
+
+.coupon-box {
+    background-color: #fffaf0;
+}
+
+.cart-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.payment-btn {
+    border: 2px solid #ccc;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.payment-btn a {
+    text-decoration: underline;
+    color: inherit;
+    font-size: 0.9rem;
+}
+
+.payment-btn.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+.payment-btn.active a {
+    color: white;
+    text-decoration: underline;
+}
+
+.payment-btn:hover {
+    border-color: #007bff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.product-card {
+    border-top: 1px dashed #ccc;
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+.coupon-link {
+    color: #ff5722;
+    font-weight: 500;
+    cursor: pointer;
+}
+.clr{
+    color: #001f5f
+}
+.choose-plan{
+    padding-top: 25px;
+}
+.product-image{
+    width: 170px;height: 160px
+}
+
